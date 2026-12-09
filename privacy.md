@@ -1,11 +1,11 @@
 # AKASHA 개인정보처리방침 / Privacy Policy
 
-- 시행일 / Effective date: 2026-08-03
+- 시행일 / Effective date: 2026-12-09
 - 운영자 / Operator: RunicAtelier
 - 문의 / Contact: runicatelier@gmail.com
 - 지원 커뮤니티 / Support community: https://discord.gg/ugwVTndHy4
 
-이 문서는 AKASHA Windows 데스크톱 앱과 RunicAtelier가 직접 처리하는 지원 문의에 적용됩니다. Steam, Discord 및 GitHub는 각각 별도의 개인정보처리방침에 따라 운영됩니다.
+이 문서는 AKASHA Windows 데스크톱 앱과 RunicAtelier가 직접 처리하는 지원 문의에 적용됩니다. Steam, Discord, GitHub, Google 및 사용자가 직접 연결한 외부 도구는 각각 별도의 개인정보처리방침에 따라 운영됩니다.
 
 ---
 
@@ -13,25 +13,59 @@
 
 ### 1. 핵심 요약
 
-AKASHA는 로컬 우선 개인 아카이브 앱입니다. AKASHA 계정이나 사용자의 개인 아카이브를 보관하는 RunicAtelier 중앙 서버를 운영하지 않습니다. 사용자가 작성한 기록과 이미지는 사용자가 선택한 장치의 로컬 폴더에 저장됩니다.
+AKASHA는 로컬 우선 개인 아카이브 앱입니다. AKASHA 계정이나 사용자의 개인 아카이브를 보관하는 RunicAtelier 중앙 서버를 운영하지 않습니다. 사용자가 작성한 기록과 이미지는 사용자가 선택한 폴더(Vault)에 저장됩니다. 이 폴더는 PC의 로컬 폴더일 수도 있고, 사용자가 고른 Google 드라이브 같은 동기화 폴더일 수도 있습니다.
 
-Steam 기능을 사용할 때는 Valve가 제공하는 플랫폼 및 Inventory 정보가 처리됩니다. Discord나 이메일로 지원을 요청하면 사용자가 직접 보낸 내용만 RunicAtelier가 받습니다.
+AKASHA는 별점·상태·한줄평이 바뀌기 전 값을 Vault 안에 남기는 "판단의 변화 기록(나이테)"을 기본으로 켜 둡니다(3절). 사용자가 "에이전트 창구"를 켜면, 사용자가 연결한 외부 에이전트가 읽을 안내와 사본을 Vault 안에 준비합니다(4절). 두 기능 모두 RunicAtelier로 아무것도 보내지 않습니다.
 
-### 2. 장치에 로컬로 저장되는 정보
+Steam 기능을 사용할 때는 Valve가 제공하는 플랫폼 및 Inventory 정보가 처리됩니다. 포스터 이미지를 찾거나 가져올 때는 Google 또는 이미지가 있는 사이트에 연결합니다(5절). Discord나 이메일로 지원을 요청하면 사용자가 직접 보낸 내용만 RunicAtelier가 받습니다.
 
-AKASHA는 기능 제공, 파일 안전성 및 복구를 위해 다음 정보를 사용자의 장치에 저장하거나 처리할 수 있습니다.
+### 2. Vault와 장치에 저장되는 정보
+
+AKASHA는 기능 제공, 파일 안전성 및 복구를 위해 다음 정보를 사용자의 Vault 또는 장치에 저장하거나 처리할 수 있습니다.
 
 - 사용자가 선택한 Vault 폴더 경로
-- Markdown 및 YAML 기록, 감상, 메모, 평점, 상태, 태그
+- Markdown 및 YAML 기록, 일기, 감상, 메모, 장소, 평점, 상태, 태그
+- 사용자가 보관한 원본(예: 대화 내보내기). 대화 원본에는 다른 사람이 한 말이 들어 있을 수 있습니다.
 - 사용자가 추가한 포스터와 이미지
+- 판단의 변화 기록(나이테, 3절)
+- 에이전트 창구의 안내 파일, 준비한 사본, 받은 제안과 영수증(4절)
 - 테마, 화면 구성, 언어 등 앱 설정
 - 로컬 검색 인덱스, 캐시, 휴지통, 복구 초안 및 사용자가 만든 백업
+- 여러 PC에서 같은 Vault를 안전하게 쓰기 위한 기기 구분용 식별자와 기기별 작업 기록 (무작위로 만든 값이며 하드웨어 정보가 아닙니다)
 - 앱 버전, 시각, 오류·결과 코드, 거래 조정 상태 등 제한된 기술 진단 정보
 - Steam에서 마지막으로 확인된 Echo 잔액, Support Token 수량 및 테마 소유권의 로컬 캐시
 
-이 정보는 사용자가 직접 백업·동기화하거나 지원 문의에 첨부하지 않는 한 RunicAtelier로 전송되지 않습니다. 앱 제거만으로 사용자가 선택한 Vault 폴더와 별도 백업이 자동 삭제되지 않을 수 있습니다.
+이 정보는 사용자가 직접 백업·동기화하거나 지원 문의에 첨부하지 않는 한 RunicAtelier로 전송되지 않습니다. Vault를 동기화 폴더에 두면 그 안의 모든 파일(나이테와 창구 파일 포함)이 그 동기화 서비스의 정책에 따라 함께 동기화됩니다. 앱 제거만으로 사용자가 선택한 Vault 폴더와 별도 백업이 자동 삭제되지 않을 수 있습니다.
 
-### 3. Steam을 통해 처리되는 정보
+### 3. 판단의 변화 기록 (나이테)
+
+- **무엇을 남기나요.** 작품·시리즈의 별점, 나의 상태, 명예의 전당, 한줄평, 그리고 인물·대상의 평점과 상태가 앱에서 바뀌면, 바뀌기 전 값과 바뀐 값을 Vault 안 `system/history/judgement_rings/` 폴더에 한 줄씩 남깁니다. 작품 화면의 "그때와 지금"에서 볼 수 있고 예전 값으로 되돌릴 수 있습니다.
+- **예전 문장도 남습니다.** 한줄평을 고치거나 지워도, 고치기 전 문장이 이 기록에 남습니다.
+- **작품을 지워도 남습니다.** 작품을 지우면 화면에서는 그 기록을 숨기지만 파일은 Vault에 남습니다.
+- **끄는 방법.** 설정의 "이 PC에서 판단의 변화 기록하기"를 끄면 그 PC에서 새 기록만 멈춥니다. 이미 남은 기록은 지워지지 않습니다. 여러 PC에서 같은 Vault를 쓰면 PC마다 꺼야 합니다.
+- **지우는 방법.** 지금은 앱 안에서 이 기록을 지우는 기능이 없습니다. 앱은 이 기록을 스스로 고치거나 지우지 않습니다. 사용자는 Vault의 다른 파일처럼 이 폴더의 파일을 직접 지울 수 있습니다.
+- **밖으로 나가지 않습니다.** 이 기록은 Vault 안에만 있고 RunicAtelier나 다른 곳으로 보내지 않습니다. 에이전트 창구가 준비하는 사본에도 들어가지 않으며, Vault 안내 파일은 에이전트에게 이 폴더를 읽지 말라고 적습니다.
+
+### 4. 에이전트 창구와 외부 도구
+
+AKASHA 자체는 사용자의 기록을 AI 서비스로 보내지 않습니다. 다만 사용자는 직접 고른 외부 도구(AI 에이전트 등)가 Vault를 읽거나 기록을 제안하도록 연결할 수 있습니다.
+
+- **창구는 사용자가 켤 때만 생깁니다.** 설정의 "에이전트 창구 사용"을 켜면 Vault 안에 안내 파일(`00_AKASHA_START_HERE.txt`)과 `.agent-desk/` 폴더를 만듭니다. 안내 파일에는 Vault 이름, Vault ID, 앱이 마지막으로 연 날짜와 앱 버전이 적힙니다.
+- **준비해 두는 사본.** 에이전트가 읽기 쉽도록 `.agent-desk/map/`에 사본을 만듭니다. 기본으로 켜진 것은 서재 목록(제목, 분류, 평점, 상태, 태그, 연도)과 일기가 있는 날짜입니다. 최근 일기 본문, 감상 본문, 장소 이름과 태그는 기본으로 꺼져 있고 사용자가 켤 때만 준비합니다. 한줄평, 인용, 보관한 원본, 판단의 변화 기록, 이미지는 준비하지 않습니다. 민감한 정보로 보이는 줄은 빼고, 꺼진 항목의 사본은 비웁니다.
+- **에이전트가 남기는 것.** 에이전트는 `.agent-desk/inbox/`에 파일을 넣어 일기, 감상, 장소, 시리즈를 "제안"합니다. 앱은 이를 받아 설정에 따라 저장하거나(하루 30개까지) 사용자의 확인을 기다리고, 결과를 `.agent-desk/receipts/`에 남깁니다. 창구는 기존 기록을 고치거나 지우지 않습니다. 이미지 주소는 받지 않습니다. 안내 파일은 에이전트에게 주소, 전화번호, 이메일, 카드·계좌 번호, 비밀번호를 쓰지 말라고 적습니다.
+- **창구는 잠금이 아닙니다.** 에이전트를 사용자의 Google 드라이브 같은 저장소에 연결하면, 그 에이전트는 창구만이 아니라 그 저장소에 있는 Vault 전체를 보고 바꿀 수 있습니다. AKASHA는 이를 막을 수 없습니다. 에이전트가 앱 밖에서 기록 파일을 바꾸면 앱이 알아채고 "앱 밖에서 바뀐 기록"으로 알려 드리지만, 되돌리지는 않습니다. 이 알림에는 파일 이름과 개수만 나오고 내용은 나오지 않으며, 알림 목록은 Vault에 저장하지 않습니다.
+- **PC의 명령줄 도구.** 사용자가 PC에서 직접 실행한 도구는 AKASHA의 명령줄 기능으로 기록을 읽거나 제안할 수 있습니다. 이때 다른 사람의 말이 담긴 원본은 사용자가 원본마다 켜지 않는 한 그 부분을 빼고 보여 줍니다.
+- **외부 도구의 처리.** 사용자가 연결한 에이전트나 도구가 읽은 내용을 어떻게 처리하는지는 그 서비스의 개인정보처리방침이 정합니다. RunicAtelier는 그 내용을 받지 않습니다. 원하지 않는 기록은 에이전트가 접근하는 저장소에 두지 않거나, 창구를 끄고 준비 항목을 꺼 두세요.
+- **끄면.** 창구를 끄거나 잠시 멈추면 새 제안을 받지 않고, 일기·감상·장소 사본을 비웁니다. 이미 저장한 기록은 바뀌지 않습니다. 앱은 에이전트가 넣은 inbox 파일을 지우지 않으며, 처리가 끝난 영수증은 inbox 파일이 없어지고 30일이 지나면 지웁니다.
+
+### 5. 포스터 검색과 이미지 가져오기
+
+- 사용자가 포스터 찾기를 실행하면, 앱은 사용자가 입력한 검색어로 Google 이미지 검색 페이지를 앱 안의 비공개(InPrivate) 창에서 엽니다. 이때 검색어와 사용자의 IP 주소 등 일반적인 접속 정보가 Google에 전달되며, [Google 개인정보처리방침](https://policies.google.com/privacy)이 적용됩니다. 이 창은 사용자의 브라우저 프로필과 분리되어 있습니다.
+- "브라우저에서 찾기"를 누르면 사용자의 기본 브라우저에서 Google 또는 Pinterest 검색이 열립니다. 이후는 그 브라우저와 사이트의 정책에 따릅니다.
+- 사용자가 고른 이미지나, 사용자 또는 연결된 도구가 제안한 이미지 주소의 그림을 가져올 때 앱은 그 이미지가 있는 사이트에 직접 연결합니다. 그 사이트는 일반적인 접속 정보(IP 주소 등)를 받을 수 있습니다. 앱은 공개 인터넷 주소의 이미지만 가져오며, 가져온 이미지는 Vault에 저장합니다.
+- 검색어는 작품이나 시리즈 제목으로 미리 채워지며 사용자가 고칠 수 있습니다. 이 기능들은 검색어 외에 사용자의 기록 내용을 보내지 않습니다.
+
+### 6. Steam을 통해 처리되는 정보
 
 Steam 버전의 AKASHA는 설치, 업데이트, 앱 소유 상태, 가격, Steam Inventory 및 선택적 거래 기능을 위해 Steamworks를 사용합니다. AKASHA는 Steam이 제공하는 다음과 같은 신호를 처리할 수 있습니다.
 
@@ -46,20 +80,19 @@ Support Token 판매가 활성화되는 경우 결제는 Steam Wallet에서 Valv
 
 Steam의 개인정보 처리에는 [Valve 개인정보처리방침](https://store.steampowered.com/privacy_agreement/)이 적용됩니다.
 
-### 4. 수집하거나 전송하지 않는 정보
+### 7. 수집하거나 전송하지 않는 정보
 
 현재 AKASHA는 다음을 하지 않습니다.
 
 - RunicAtelier 서버로 Vault 내용 업로드
 - 광고, 행동 분석 또는 사용자 추적 SDK 사용
 - 사용 통계나 원격 텔레메트리 전송
-- 개인 기록을 외부 AI 서비스로 전송
+- 앱이 직접 개인 기록을 외부 AI 서비스로 전송 (사용자가 연결한 외부 도구는 4절)
 - 개인 데이터를 판매하거나 대여
-- 외부 서버에서 카탈로그 검색 수행
 
-작품 카탈로그와 검색 인덱스는 앱에 포함되며, 갱신은 앱 업데이트로 제공됩니다. 생성형 AI는 개발 과정에서 일부 프로그래밍과 시각 자산 제작에 사용되었지만, 앱 실행 중 사용자의 기록을 AI 서비스로 보내지는 않습니다.
+생성형 AI는 개발 과정에서 일부 프로그래밍과 시각 자산 제작에 사용되었지만, 앱 실행 중 사용자의 기록을 AI 서비스로 보내지는 않습니다.
 
-### 5. 지원 문의와 제3자 서비스
+### 8. 지원 문의와 제3자 서비스
 
 지원은 Discord와 이메일을 통해 제공됩니다.
 
@@ -68,23 +101,23 @@ Steam의 개인정보 처리에는 [Valve 개인정보처리방침](https://stor
 - Discord 사용에는 [Discord 개인정보처리방침](https://discord.com/privacy)이 적용됩니다.
 - 이 정책 문서는 GitHub에 공개되어 있으며, 해당 페이지 이용에는 GitHub의 개인정보처리방침이 적용됩니다.
 
-### 6. 보관, 삭제 및 사용자의 선택
+### 9. 보관, 삭제 및 사용자의 선택
 
-로컬 데이터는 사용자가 삭제할 때까지 사용자의 장치에 남습니다. 사용자는 Vault와 백업 파일을 직접 열람, 수정, 복사 또는 삭제할 수 있습니다.
+로컬 데이터는 사용자가 삭제할 때까지 사용자의 Vault나 장치에 남습니다. 사용자는 Vault와 백업 파일을 직접 열람, 수정, 복사 또는 삭제할 수 있습니다. 판단의 변화 기록은 작품을 지워도 남으며, 끄고 지우는 방법은 3절에 있습니다. 에이전트 창구를 끄는 방법과 창구 파일의 보관은 4절에 있습니다.
 
 Steam Inventory와 거래 기록의 보관·삭제는 Valve의 정책과 법적 의무에 따릅니다. Discord 데이터는 Discord의 정책과 서버 설정에 따릅니다.
 
 RunicAtelier가 보유한 지원 이메일이나 첨부파일의 열람, 정정 또는 삭제를 요청하려면 runicatelier@gmail.com으로 연락하세요. 법적 보존 의무나 보안상 필요한 예외가 있을 수 있습니다.
 
-### 7. 보안
+### 10. 보안
 
-AKASHA는 개인 Vault를 중앙 서버에 모으지 않아 서버 유출 범위를 줄입니다. 다만 장치, 운영체제 계정, 사용자가 선택한 동기화 서비스와 백업의 보안은 사용자가 관리해야 합니다. 공유 장치나 공개 폴더에는 민감한 기록을 보관하지 않는 것이 좋습니다.
+AKASHA는 개인 Vault를 중앙 서버에 모으지 않아 서버 유출 범위를 줄입니다. 다만 장치, 운영체제 계정, 사용자가 선택한 동기화 서비스, 백업, 그리고 Vault에 연결한 외부 도구의 보안은 사용자가 관리해야 합니다. 공유 장치나 공개 폴더에는 민감한 기록을 보관하지 않는 것이 좋습니다.
 
-### 8. 아동의 개인정보
+### 11. 아동의 개인정보
 
 AKASHA는 만 13세 미만의 아동을 대상으로 하지 않으며, RunicAtelier는 만 13세 미만 아동의 개인정보를 고의로 수집하지 않습니다. Steam 및 거주 지역의 연령 제한이 별도로 적용될 수 있습니다.
 
-### 9. 정책 변경
+### 12. 정책 변경
 
 AKASHA의 데이터 처리 방식이 변경되면 이 문서와 시행일을 갱신합니다. 중앙 서버, 분석, 클라우드 저장 또는 새로운 외부 데이터 처리가 추가되는 경우 공개 전에 정책을 수정합니다.
 
@@ -94,25 +127,59 @@ AKASHA의 데이터 처리 방식이 변경되면 이 문서와 시행일을 갱
 
 ### 1. Summary
 
-AKASHA is a local-first personal archive application. It does not require an AKASHA account, and RunicAtelier does not operate a central server that stores users' personal archives. Records and images created by the user are stored in a local folder selected on the user's device.
+AKASHA is a local-first personal archive application. It does not require an AKASHA account, and RunicAtelier does not operate a central server that stores users' personal archives. Records and images created by the user are stored in a folder the user selects (the Vault). This may be a local folder on the PC or a synchronization folder the user chooses, such as Google Drive.
 
-When Steam features are used, AKASHA processes platform and Inventory information made available by Valve. If a user requests support through Discord or email, RunicAtelier receives only the information the user chooses to send.
+By default, AKASHA keeps a "judgement history" (rings) of earlier ratings, statuses and one-line reviews inside the Vault (section 3). If the user turns on the "agent desk," AKASHA prepares guide files and copies inside the Vault for external agents the user connects (section 4). Neither feature sends anything to RunicAtelier.
 
-### 2. Information stored locally on the device
+When Steam features are used, AKASHA processes platform and Inventory information made available by Valve. When the user searches for or imports a poster image, AKASHA connects to Google or to the site hosting the image (section 5). If a user requests support through Discord or email, RunicAtelier receives only the information the user chooses to send.
 
-AKASHA may store or process the following information on the user's device to provide features, protect files, and support recovery:
+### 2. Information stored in the Vault and on the device
+
+AKASHA may store or process the following information in the user's Vault or on the user's device to provide features, protect files, and support recovery:
 
 - the path to the Vault folder selected by the user;
-- Markdown and YAML records, reflections, notes, ratings, status, and tags;
+- Markdown and YAML records, diaries, reflections, notes, places, ratings, status, and tags;
+- originals the user chooses to keep (for example, a conversation export), which may contain other people's words;
 - posters and images added by the user;
+- the judgement history (rings, section 3);
+- agent desk guide files, prepared copies, received proposals, and receipts (section 4);
 - application preferences such as theme, layout, and language;
 - local search indexes, caches, trash, recovery drafts, and backups created by the user;
+- device identifiers and per-device operation records used to share one Vault safely across several PCs (randomly generated, not hardware information);
 - limited technical diagnostics such as application version, timestamps, error or result codes, and transaction-reconciliation state; and
 - a local cache of the last Steam-verified Echo balance, Support Token count, and theme entitlements.
 
-This information is not transmitted to RunicAtelier unless the user independently backs it up or synchronizes it through another service, or chooses to attach it to a support request. Uninstalling the application may not automatically delete a separately selected Vault folder or backups.
+This information is not transmitted to RunicAtelier unless the user independently backs it up or synchronizes it through another service, or chooses to attach it to a support request. If the Vault is in a synchronization folder, every file in it, including the judgement history and agent desk files, is synchronized under that service's policies. Uninstalling the application may not automatically delete a separately selected Vault folder or backups.
 
-### 3. Information processed through Steam
+### 3. Judgement history (rings)
+
+- **What is kept.** When a rating, my status, hall-of-fame mark or one-line review of a Work or Series, or the rating or state of a person or subject, changes in the app, AKASHA appends the earlier and new values to the `system/history/judgement_rings/` folder inside the Vault. The user can view them under "Then and now" and restore an earlier value.
+- **Earlier wording is kept.** If the user edits or removes a one-line review, the earlier text remains in this history.
+- **It outlives deleting a Work.** When a Work is deleted, the app hides its history, but the files remain in the Vault.
+- **Turning it off.** Turning off "Record judgement changes on this PC" in Settings stops new entries on that PC only. Existing entries are not deleted. If several PCs use the same Vault, it must be turned off on each PC.
+- **Deleting it.** The app currently has no in-app way to delete this history, and the app never edits or deletes it on its own. The user can delete the files in this folder directly, like any other Vault file.
+- **It stays in the Vault.** This history is not sent to RunicAtelier or anywhere else. It is not included in the copies prepared for the agent desk, and the Vault's guide file tells agents not to read this folder.
+
+### 4. Agent desk and external tools
+
+AKASHA itself does not send the user's records to any AI service. The user may, however, connect external tools of their choice (such as AI agents) to read the Vault or propose records.
+
+- **The desk exists only if the user turns it on.** Turning on "Use the agent desk" in Settings creates a guide file (`00_AKASHA_START_HERE.txt`) and a `.agent-desk/` folder in the Vault. The guide file shows the Vault name, Vault ID, the date AKASHA last opened it, and the app version.
+- **Prepared copies.** To make reading easier for agents, AKASHA writes copies to `.agent-desk/map/`. On by default: the library list (titles, categories, ratings, statuses, tags, years) and the dates that have diary entries. Off by default and prepared only if the user turns them on: recent diary text, reflection text, and place names and tags. One-line reviews, quotes, kept originals, the judgement history, and images are never prepared. Lines that look sensitive are left out, and copies of items that are turned off are emptied.
+- **What agents leave.** An agent proposes diaries, reflections, places, or Series by putting a file into `.agent-desk/inbox/`. AKASHA saves the proposal according to the user's settings (up to 30 per day) or waits for the user's review, and writes the outcome to `.agent-desk/receipts/`. The desk never edits or deletes existing records and does not accept image addresses. The guide tells agents not to write addresses, phone numbers, e-mail, card or account numbers, or passwords.
+- **The desk is not a lock.** If an agent is connected to storage such as the user's Google Drive, it can see and change the whole Vault in that storage, not only the desk. AKASHA cannot prevent this. If an agent changes record files outside the app, AKASHA notices and reports "records changed outside the app," but does not revert them. These notices show file names and counts only, never content, and the list of notices is not saved to the Vault.
+- **Command-line tools on the PC.** Tools the user runs on the PC can read or propose records through AKASHA's command-line features. Other people's words in kept originals are withheld from those answers unless the user turns sharing on for that original.
+- **Processing by external tools.** How a connected agent or tool handles what it reads is governed by that service's privacy policy. RunicAtelier does not receive that content. Keep records you do not want an agent to see out of storage it can access, or turn the desk and its prepared items off.
+- **Turning it off.** When the desk is turned off or paused, it accepts no new proposals and empties the diary, reflection, and place copies. Records already saved do not change. AKASHA does not delete the inbox files agents leave; it deletes its own receipts 30 days after the matching inbox file is gone.
+
+### 5. Poster search and image import
+
+- When the user runs a poster search, AKASHA opens a Google Images search page for the user's search term in a private (InPrivate) in-app window. The search term and ordinary connection information, such as the user's IP address, are sent to Google, and [Google's Privacy Policy](https://policies.google.com/privacy) applies. This window is separate from the user's browser profile.
+- "Search in browser" opens a Google or Pinterest search in the user's default browser, which is then governed by that browser's and site's policies.
+- When AKASHA imports an image the user picked, or an image address proposed by the user or a connected tool, it connects directly to the site hosting the image. That site may receive ordinary connection information such as the IP address. AKASHA imports images only from public internet addresses and saves them in the Vault.
+- The search term is prefilled from the Work or Series title and can be edited by the user. Apart from the search term, these features do not send the content of the user's records.
+
+### 6. Information processed through Steam
 
 The Steam version of AKASHA uses Steamworks for installation, updates, application ownership, prices, Steam Inventory, and optional transaction features. AKASHA may process signals made available by Steam, including:
 
@@ -127,20 +194,19 @@ If Support Token sales are enabled, Valve processes payment through Steam Wallet
 
 Steam processing is governed by [Valve's Privacy Policy](https://store.steampowered.com/privacy_agreement/).
 
-### 4. Information AKASHA does not collect or transmit
+### 7. Information AKASHA does not collect or transmit
 
 AKASHA currently does not:
 
 - upload Vault content to a RunicAtelier server;
 - use advertising, behavioral analytics, or user-tracking SDKs;
 - transmit usage analytics or remote telemetry;
-- send personal records to an external AI service;
-- sell or rent personal data; or
-- perform catalog searches through an external server.
+- itself send personal records to an external AI service (for external tools the user connects, see section 4); or
+- sell or rent personal data.
 
-The work catalog and search index are bundled with the application and are updated through application updates. Generative AI was used during development for some programming and visual assets, but the running application does not send users' records to an AI service.
+Generative AI was used during development for some programming and visual assets, but the running application does not send users' records to an AI service.
 
-### 5. Support requests and third-party services
+### 8. Support requests and third-party services
 
 Support is provided through Discord and email.
 
@@ -149,22 +215,22 @@ Support is provided through Discord and email.
 - Discord use is governed by the [Discord Privacy Policy](https://discord.com/privacy).
 - This policy is publicly hosted on GitHub, and use of the hosting page is governed by GitHub's privacy policy.
 
-### 6. Retention, deletion, and user choices
+### 9. Retention, deletion, and user choices
 
-Local data remains on the user's device until the user deletes it. Users can directly inspect, edit, copy, or delete their Vault and backup files.
+Local data remains in the user's Vault or on the device until the user deletes it. Users can directly inspect, edit, copy, or delete their Vault and backup files. The judgement history remains after a Work is deleted; section 3 explains how to turn it off and delete it. Section 4 explains how to turn off the agent desk and how its files are kept.
 
 Retention and deletion of Steam Inventory and transaction records are governed by Valve's policies and legal obligations. Discord data is governed by Discord's policies and the server's settings.
 
 To request access to, correction of, or deletion of support emails or attachments held by RunicAtelier, contact runicatelier@gmail.com. Legal-retention or security exceptions may apply.
 
-### 7. Security
+### 10. Security
 
-AKASHA reduces central-server exposure by not collecting personal Vaults on a RunicAtelier server. Users remain responsible for the security of their device, operating-system account, selected synchronization services, and backups. Sensitive records should not be stored in shared devices or public folders.
+AKASHA reduces central-server exposure by not collecting personal Vaults on a RunicAtelier server. Users remain responsible for the security of their device, operating-system account, selected synchronization services, backups, and any external tools they connect to the Vault. Sensitive records should not be stored in shared devices or public folders.
 
-### 8. Children's privacy
+### 11. Children's privacy
 
 AKASHA is not directed to children under 13, and RunicAtelier does not knowingly collect personal information from children under 13. Steam and local age restrictions may also apply.
 
-### 9. Changes to this policy
+### 12. Changes to this policy
 
 If AKASHA's data practices change, this document and its effective date will be updated. The policy will be revised before introducing a central server, analytics, cloud storage, or other new external data processing.
