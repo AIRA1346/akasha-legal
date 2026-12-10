@@ -1,6 +1,6 @@
 # AKASHA 개인정보처리방침 / Privacy Policy
 
-- 시행일 / Effective date: 2026-12-09
+- 시행일 / Effective date: 2026-12-10
 - 운영자 / Operator: RunicAtelier
 - 문의 / Contact: runicatelier@gmail.com
 - 지원 커뮤니티 / Support community: https://discord.gg/ugwVTndHy4
@@ -52,7 +52,7 @@ AKASHA 자체는 사용자의 기록을 AI 서비스로 보내지 않습니다. 
 
 - **창구는 사용자가 켤 때만 생깁니다.** 설정의 "에이전트 창구 사용"을 켜면 Vault 안에 안내 파일(`00_AKASHA_START_HERE.txt`)과 `.agent-desk/` 폴더를 만듭니다. 안내 파일에는 Vault 이름, Vault ID, 앱이 마지막으로 연 날짜와 앱 버전이 적힙니다.
 - **준비해 두는 사본.** 에이전트가 읽기 쉽도록 `.agent-desk/map/`에 사본을 만듭니다. 기본으로 켜진 것은 서재 목록(제목, 분류, 평점, 상태, 태그, 연도)과 일기가 있는 날짜입니다. 최근 일기 본문, 감상 본문, 장소 이름과 태그는 기본으로 꺼져 있고 사용자가 켤 때만 준비합니다. 한줄평, 인용, 보관한 원본, 판단의 변화 기록, 이미지는 준비하지 않습니다. 민감한 정보로 보이는 줄은 빼고, 꺼진 항목의 사본은 비웁니다.
-- **에이전트가 남기는 것.** 에이전트는 `.agent-desk/inbox/`에 파일을 넣어 일기, 감상, 장소, 시리즈를 "제안"합니다. 앱은 이를 받아 설정에 따라 저장하거나(하루 30개까지) 사용자의 확인을 기다리고, 결과를 `.agent-desk/receipts/`에 남깁니다. 창구는 기존 기록을 고치거나 지우지 않습니다. 이미지 주소는 받지 않습니다. 안내 파일은 에이전트에게 주소, 전화번호, 이메일, 카드·계좌 번호, 비밀번호를 쓰지 말라고 적습니다.
+- **에이전트가 남기는 것.** 에이전트는 `.agent-desk/inbox/`에 파일을 넣어 일기, 감상, 장소, 시리즈, 본 작품 이야기를 "제안"하거나, 사용자가 부탁한 작품을 휴지통으로 옮겨 달라고 요청합니다. 앱은 이를 받아 설정에 따라 저장하거나(모든 에이전트를 합쳐 사용자가 정한 하루 한도까지, 기본 300개) 사용자의 확인을 기다리고, 결과를 `.agent-desk/receipts/`에 남깁니다. 창구는 기존 기록을 고치지 않습니다. 휴지통으로 옮긴 작품과 그 작품에만 딸린 기록은 사용자가 휴지통에서 되살릴 수 있고, 창구는 아무것도 영구 삭제하지 않습니다. 이미지 주소는 받지 않습니다. 안내 파일은 에이전트에게 주소, 전화번호, 이메일, 카드·계좌 번호, 비밀번호를 쓰지 말라고 적습니다.
 - **창구는 잠금이 아닙니다.** 에이전트를 사용자의 Google 드라이브 같은 저장소에 연결하면, 그 에이전트는 창구만이 아니라 그 저장소에 있는 Vault 전체를 보고 바꿀 수 있습니다. AKASHA는 이를 막을 수 없습니다. 에이전트가 앱 밖에서 기록 파일을 바꾸면 앱이 알아채고 "앱 밖에서 바뀐 기록"으로 알려 드리지만, 되돌리지는 않습니다. 이 알림에는 파일 이름과 개수만 나오고 내용은 나오지 않으며, 알림 목록은 Vault에 저장하지 않습니다.
 - **PC의 명령줄 도구.** 사용자가 PC에서 직접 실행한 도구는 AKASHA의 명령줄 기능으로 기록을 읽거나 제안할 수 있습니다. 이때 다른 사람의 말이 담긴 원본은 사용자가 원본마다 켜지 않는 한 그 부분을 빼고 보여 줍니다.
 - **외부 도구의 처리.** 사용자가 연결한 에이전트나 도구가 읽은 내용을 어떻게 처리하는지는 그 서비스의 개인정보처리방침이 정합니다. RunicAtelier는 그 내용을 받지 않습니다. 원하지 않는 기록은 에이전트가 접근하는 저장소에 두지 않거나, 창구를 끄고 준비 항목을 꺼 두세요.
@@ -166,7 +166,7 @@ AKASHA itself does not send the user's records to any AI service. The user may, 
 
 - **The desk exists only if the user turns it on.** Turning on "Use the agent desk" in Settings creates a guide file (`00_AKASHA_START_HERE.txt`) and a `.agent-desk/` folder in the Vault. The guide file shows the Vault name, Vault ID, the date AKASHA last opened it, and the app version.
 - **Prepared copies.** To make reading easier for agents, AKASHA writes copies to `.agent-desk/map/`. On by default: the library list (titles, categories, ratings, statuses, tags, years) and the dates that have diary entries. Off by default and prepared only if the user turns them on: recent diary text, reflection text, and place names and tags. One-line reviews, quotes, kept originals, the judgement history, and images are never prepared. Lines that look sensitive are left out, and copies of items that are turned off are emptied.
-- **What agents leave.** An agent proposes diaries, reflections, places, or Series by putting a file into `.agent-desk/inbox/`. AKASHA saves the proposal according to the user's settings (up to 30 per day) or waits for the user's review, and writes the outcome to `.agent-desk/receipts/`. The desk never edits or deletes existing records and does not accept image addresses. The guide tells agents not to write addresses, phone numbers, e-mail, card or account numbers, or passwords.
+- **What agents leave.** An agent proposes diaries, reflections, places, Series or notes on works it was told about by putting a file into `.agent-desk/inbox/`, or asks to move a work the user named to the trash. AKASHA saves the proposal according to the user's settings (within the one daily limit the user sets for all agents together, 300 by default) or waits for the user's review, and writes the outcome to `.agent-desk/receipts/`. The desk never edits existing records. A work moved to the trash, with the records that belong only to it, can be restored from the trash; the desk never deletes anything permanently. It does not accept image addresses. The guide tells agents not to write addresses, phone numbers, e-mail, card or account numbers, or passwords.
 - **The desk is not a lock.** If an agent is connected to storage such as the user's Google Drive, it can see and change the whole Vault in that storage, not only the desk. AKASHA cannot prevent this. If an agent changes record files outside the app, AKASHA notices and reports "records changed outside the app," but does not revert them. These notices show file names and counts only, never content, and the list of notices is not saved to the Vault.
 - **Command-line tools on the PC.** Tools the user runs on the PC can read or propose records through AKASHA's command-line features. Other people's words in kept originals are withheld from those answers unless the user turns sharing on for that original.
 - **Processing by external tools.** How a connected agent or tool handles what it reads is governed by that service's privacy policy. RunicAtelier does not receive that content. Keep records you do not want an agent to see out of storage it can access, or turn the desk and its prepared items off.
