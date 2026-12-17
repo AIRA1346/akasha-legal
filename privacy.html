@@ -82,7 +82,7 @@
   <p class="kicker">Runic Atelier</p>
   <h1>AKASHA 개인정보처리방침<br><span style="font-size:24px;color:var(--muted)">Privacy Policy</span></h1>
   <p class="meta">
-    시행일 / Effective date: <strong>2026-12-16</strong> (개정 / revision 2026-12-16) ·
+    시행일 / Effective date: <strong>2026-12-17</strong> (개정 / revision 2026-12-17) ·
     운영자 / Operator: <strong>Runic Atelier (RunicAtelier)</strong> ·
     앱 / App: <strong>AKASHA</strong> (Windows, Android)
   </p>
@@ -181,7 +181,7 @@
 
 <ul>
   <li>앱이 읽고 쓰는 것은 <strong>사용자가 고르거나 앱이 만든 AKASHA 볼트 폴더와 그 하위 폴더</strong>입니다. 그 안에서 기록 파일, 포스터·이미지, 창구 파일, 기기 표시 파일을 읽고 씁니다.</li>
-  <li>예외가 하나 있습니다. 이미 있는 볼트를 찾을 때 앱은 드라이브에 <code>00_AKASHA_START_HERE.txt</code>라는 이름의 파일을 조회하고, <code>system/vault_id.json</code>이 있는 폴더만 목록에 보여 줍니다. 이 조회는 폴더를 찾기 위한 것이며, 볼트가 아닌 폴더의 내용을 열거나 보여 주지 않습니다.</li>
+  <li>예외가 하나 있습니다. 이미 있는 볼트를 찾을 때 앱은 드라이브에서 사용자가 소유한 <code>vault_id.json</code>(볼트의 <code>system/vault_id.json</code>) 파일을 조회하고, 그 파일에서 볼트 ID를 읽을 수 있는 폴더만 목록에 보여 줍니다. 이 조회는 폴더를 찾기 위한 것이며, 볼트가 아닌 폴더의 내용을 열거나 보여 주지 않습니다.</li>
   <li><strong>숨기지 않고 적습니다.</strong> Google이 허용하는 드라이브 권한은 파일 단위가 아니라 계정의 드라이브 전체를 대상으로 하는 넓은 권한입니다. AKASHA는 위에 적은 범위 밖의 파일을 읽거나 바꾸지 않도록 설계·시험되어 있고, 그 밖의 파일에 접근할 기능을 앱에 두지 않았습니다. 그래도 권한 자체의 범위는 넓다는 점을 알고 허용해 주세요.</li>
 </ul>
 
@@ -218,7 +218,7 @@
 <h2>7. 포스터 검색과 이미지 가져오기</h2>
 
 <ul>
-  <li>사용자가 포스터 찾기를 실행하면, 앱은 사용자가 입력한 검색어로 Google 이미지 검색 페이지를 앱 안의 비공개 창(Windows: InPrivate 창, Android: 앱 내 웹뷰)에서 엽니다. 이때 검색어와 사용자의 IP 주소 등 일반적인 접속 정보가 Google에 전달되며, <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 적용됩니다. 이 창은 사용자의 브라우저 프로필과 분리되어 있습니다.</li>
+  <li>사용자가 포스터 찾기를 실행하면, 앱은 사용자가 입력한 검색어로 Google 이미지 검색 페이지를 앱 안의 비공개 창(Windows: InPrivate 창)에서 엽니다. 이때 검색어와 사용자의 IP 주소 등 일반적인 접속 정보가 Google에 전달되며, <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>이 적용됩니다. 이 창은 사용자의 브라우저 프로필과 분리되어 있습니다.</li>
   <li>"브라우저에서 찾기"를 누르면 사용자의 기본 브라우저에서 Google 또는 Pinterest 검색이 열립니다. 이후는 그 브라우저와 사이트의 정책에 따릅니다.</li>
   <li>사용자가 고른 이미지나, 사용자 또는 연결된 도구가 제안한 이미지 주소의 그림을 가져올 때 앱은 그 이미지가 있는 사이트에 직접 연결합니다. 그 사이트는 일반적인 접속 정보(IP 주소 등)를 받을 수 있습니다. 앱은 공개 인터넷 주소의 이미지만 가져오며, 가져온 이미지는 볼트에 저장합니다.</li>
   <li>검색어는 작품이나 시리즈 제목으로 미리 채워지며 사용자가 고칠 수 있습니다. 이 기능들은 검색어 외에 사용자의 기록 내용을 보내지 않습니다.</li>
@@ -388,7 +388,7 @@
 
 <ul>
   <li>The app reads and writes only the <strong>AKASHA Vault folder the user picks or the app creates, and its subfolders</strong>. Inside it, it reads and writes record files, posters and images, desk files, and device files.</li>
-  <li>There is one exception. When finding an existing Vault, the app queries Drive for files named <code>00_AKASHA_START_HERE.txt</code> and lists only folders that contain <code>system/vault_id.json</code>. This lookup exists to find the folder; it does not open or show the contents of folders that are not Vaults.</li>
+  <li>There is one exception. When finding an existing Vault, the app queries Drive for files named <code>vault_id.json</code> (a Vault's <code>system/vault_id.json</code>) that the user owns, and lists only folders whose Vault ID it can read from that file. This lookup exists to find the folder; it does not open or show the contents of folders that are not Vaults.</li>
   <li><strong>Stated plainly.</strong> The Drive permission Google grants covers the account's whole Drive, not single files. AKASHA is designed and tested not to read or change anything outside the scope described above, and the app has no feature that reaches other files. Even so, the permission itself is broad, and the user should grant it knowing that.</li>
 </ul>
 
@@ -425,7 +425,7 @@
 <h2>7. Poster search and image import</h2>
 
 <ul>
-  <li>When the user runs a poster search, AKASHA opens a Google Images search page for the user's search term in a private in-app window (an InPrivate window on Windows; an in-app WebView on Android). The search term and ordinary connection information, such as the user's IP address, are sent to Google, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies. This window is separate from the user's browser profile.</li>
+  <li>When the user runs a poster search, AKASHA opens a Google Images search page for the user's search term in a private in-app window (an InPrivate window on Windows). The search term and ordinary connection information, such as the user's IP address, are sent to Google, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies. This window is separate from the user's browser profile.</li>
   <li>"Search in browser" opens a Google or Pinterest search in the user's default browser, which is then governed by that browser's and site's policies.</li>
   <li>When AKASHA imports an image the user picked, or an image address proposed by the user or a connected tool, it connects directly to the site hosting the image. That site may receive ordinary connection information such as the IP address. AKASHA imports images only from public internet addresses and saves them in the Vault.</li>
   <li>The search term is prefilled from the Work or Series title and can be edited by the user. Apart from the search term, these features do not send the content of the user's records.</li>
@@ -517,6 +517,11 @@ Support community: <a href="https://discord.gg/ugwVTndHy4">Discord</a></p>
   </thead>
   <tbody>
     <tr>
+      <td>2026-12-17</td>
+      <td>6.2절의 볼트 식별 파일명을 실제 동작에 맞게 정정(<code>vault_id.json</code>), 7절에서 Android 포스터 검색 문구 삭제(첫 Android 버전은 포스터 검색 미지원).<br>
+      Corrected the Vault identity filename in section 6.2 to <code>vault_id.json</code> as the app actually queries it, and removed the Android poster-search wording from section 7 (the first Android version has no poster search).</td>
+    </tr>
+    <tr>
       <td>2026-12-16</td>
       <td>Android 앱(Google Play)과 Google Drive 연동 추가 — 6절 신설(요청 권한, 접근 범위, 데이터 위치, 폰의 작업 사본과 동기화 기록, 접근 토큰과 연결 해지, Google Play), Google API Limited Use 문구, 나이테의 Android 현재 상태(4절), 포스터 검색의 Android 웹뷰(7절), Steam 절은 Windows 앱으로 한정(8절), 계정 삭제 안내(11절).<br>
       Android app (Google Play) and Google Drive integration added — new section 6 (permissions requested, access scope, where data goes, working copy and sync records on the phone, access tokens and disconnecting, Google Play), the Google API Limited Use statement, the judgement history's current state on Android (section 4), poster search in the Android WebView (section 7), Steam scoped to the Windows app (section 8), and account-deletion guidance (section 11).</td>
@@ -541,8 +546,8 @@ Support community: <a href="https://discord.gg/ugwVTndHy4">Discord</a></p>
 </table>
 
 <footer class="doc">
-  <p>AKASHA 개인정보처리방침 · Runic Atelier · 2026-12-16<br>
-  Privacy Policy · Runic Atelier · 2026-12-16</p>
+  <p>AKASHA 개인정보처리방침 · Runic Atelier · 2026-12-17<br>
+  Privacy Policy · Runic Atelier · 2026-12-17</p>
 </footer>
 </section>
 

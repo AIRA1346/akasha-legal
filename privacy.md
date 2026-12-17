@@ -1,6 +1,6 @@
 # AKASHA 개인정보처리방침 / Privacy Policy
 
-- 시행일 / Effective date: **2026-12-16** (개정 / revision 2026-12-16)
+- 시행일 / Effective date: **2026-12-17** (개정 / revision 2026-12-17)
 - 운영자 / Operator: **Runic Atelier (RunicAtelier)**
 - 앱 / App: **AKASHA** (Windows, Android)
 - 문의 / Contact: runicatelier@gmail.com
@@ -110,7 +110,7 @@ Android 앱은 폰에 폴더 경로가 없기 때문에, 볼트를 사용자의 
 
 - 앱이 읽고 쓰는 것은 **사용자가 고르거나 앱이 만든 AKASHA 볼트 폴더와 그 하위 폴더**입니다. 그 안에서 기록 파일, 포스터·이미지, 창구 파일, 기기 표시 파일을 읽고 씁니다.
 
-- 예외가 하나 있습니다. 이미 있는 볼트를 찾을 때 앱은 드라이브에 `00_AKASHA_START_HERE.txt`라는 이름의 파일을 조회하고, `system/vault_id.json`이 있는 폴더만 목록에 보여 줍니다. 이 조회는 폴더를 찾기 위한 것이며, 볼트가 아닌 폴더의 내용을 열거나 보여 주지 않습니다.
+- 예외가 하나 있습니다. 이미 있는 볼트를 찾을 때 앱은 드라이브에서 사용자가 소유한 `vault_id.json`(볼트의 `system/vault_id.json`) 파일을 조회하고, 그 파일에서 볼트 ID를 읽을 수 있는 폴더만 목록에 보여 줍니다. 이 조회는 폴더를 찾기 위한 것이며, 볼트가 아닌 폴더의 내용을 열거나 보여 주지 않습니다.
 
 - **숨기지 않고 적습니다.** Google이 허용하는 드라이브 권한은 파일 단위가 아니라 계정의 드라이브 전체를 대상으로 하는 넓은 권한입니다. AKASHA는 위에 적은 범위 밖의 파일을 읽거나 바꾸지 않도록 설계·시험되어 있고, 그 밖의 파일에 접근할 기능을 앱에 두지 않았습니다. 그래도 권한 자체의 범위는 넓다는 점을 알고 허용해 주세요.
 
@@ -148,7 +148,7 @@ Android 앱은 Google Play를 통해 배포됩니다. 설치·업데이트·기�
 
 ## 7. 포스터 검색과 이미지 가져오기
 
-- 사용자가 포스터 찾기를 실행하면, 앱은 사용자가 입력한 검색어로 Google 이미지 검색 페이지를 앱 안의 비공개 창(Windows: InPrivate 창, Android: 앱 내 웹뷰)에서 엽니다. 이때 검색어와 사용자의 IP 주소 등 일반적인 접속 정보가 Google에 전달되며, [Google 개인정보처리방침](https://policies.google.com/privacy)이 적용됩니다. 이 창은 사용자의 브라우저 프로필과 분리되어 있습니다.
+- 사용자가 포스터 찾기를 실행하면, 앱은 사용자가 입력한 검색어로 Google 이미지 검색 페이지를 앱 안의 비공개 창(Windows: InPrivate 창)에서 엽니다. 이때 검색어와 사용자의 IP 주소 등 일반적인 접속 정보가 Google에 전달되며, [Google 개인정보처리방침](https://policies.google.com/privacy)이 적용됩니다. 이 창은 사용자의 브라우저 프로필과 분리되어 있습니다.
 
 - "브라우저에서 찾기"를 누르면 사용자의 기본 브라우저에서 Google 또는 Pinterest 검색이 열립니다. 이후는 그 브라우저와 사이트의 정책에 따릅니다.
 
@@ -344,7 +344,7 @@ A phone has no folder path, so the Android app keeps the Vault in the user's Goo
 
 - The app reads and writes only the **AKASHA Vault folder the user picks or the app creates, and its subfolders**. Inside it, it reads and writes record files, posters and images, desk files, and device files.
 
-- There is one exception. When finding an existing Vault, the app queries Drive for files named `00_AKASHA_START_HERE.txt` and lists only folders that contain `system/vault_id.json`. This lookup exists to find the folder; it does not open or show the contents of folders that are not Vaults.
+- There is one exception. When finding an existing Vault, the app queries Drive for files named `vault_id.json` (a Vault's `system/vault_id.json`) that the user owns, and lists only folders whose Vault ID it can read from that file. This lookup exists to find the folder; it does not open or show the contents of folders that are not Vaults.
 
 - **Stated plainly.** The Drive permission Google grants covers the account's whole Drive, not single files. AKASHA is designed and tested not to read or change anything outside the scope described above, and the app has no feature that reaches other files. Even so, the permission itself is broad, and the user should grant it knowing that.
 
@@ -382,7 +382,7 @@ The Android app is distributed through Google Play. Information that Google Play
 
 ## 7. Poster search and image import
 
-- When the user runs a poster search, AKASHA opens a Google Images search page for the user's search term in a private in-app window (an InPrivate window on Windows; an in-app WebView on Android). The search term and ordinary connection information, such as the user's IP address, are sent to Google, and the [Google Privacy Policy](https://policies.google.com/privacy) applies. This window is separate from the user's browser profile.
+- When the user runs a poster search, AKASHA opens a Google Images search page for the user's search term in a private in-app window (an InPrivate window on Windows). The search term and ordinary connection information, such as the user's IP address, are sent to Google, and the [Google Privacy Policy](https://policies.google.com/privacy) applies. This window is separate from the user's browser profile.
 
 - "Search in browser" opens a Google or Pinterest search in the user's default browser, which is then governed by that browser's and site's policies.
 
@@ -477,6 +477,7 @@ Support community: [Discord](https://discord.gg/ugwVTndHy4)
 ## 변경 이력 / Change history
 | 시행일 / Effective | 내용 / Summary |
 | --- | --- |
+| 2026-12-17 | 6.2절의 볼트 식별 파일명을 실제 동작에 맞게 정정(`vault_id.json`), 7절에서 Android 포스터 검색 문구 삭제(첫 Android 버전은 포스터 검색 미지원). / Corrected the Vault identity filename in section 6.2 to `vault_id.json` as the app actually queries it, and removed the Android poster-search wording from section 7 (the first Android version has no poster search). |
 | 2026-12-16 | Android 앱(Google Play)과 Google Drive 연동 추가 — 6절 신설(요청 권한, 접근 범위, 데이터 위치, 폰의 작업 사본과 동기화 기록, 접근 토큰과 연결 해지, Google Play), Google API Limited Use 문구, 나이테의 Android 현재 상태(4절), 포스터 검색의 Android 웹뷰(7절), Steam 절은 Windows 앱으로 한정(8절), 계정 삭제 안내(11절). / Android app (Google Play) and Google Drive integration added — new section 6 (permissions requested, access scope, where data goes, working copy and sync records on the phone, access tokens and disconnecting, Google Play), the Google API Limited Use statement, the judgement history's current state on Android (section 4), poster search in the Android WebView (section 7), Steam scoped to the Windows app (section 8), and account-deletion guidance (section 11). |
 | 2026-12-13 | 에이전트 창구 문구를 실제 동작(모든 볼트에 존재, 끄는 대신 멈춤)에 맞춤. / Agent desk wording aligned with the shipped behaviour (present in every Vault; paused rather than switched off). |
 | 2026-12-10 | 에이전트가 남길 수 있는 것(작품 메모, 작품 휴지통 이동)과 24시간 자동 저장 한도(기본 300) 반영. / Agent desk grant v2 and the daily automatic-save limit. |
